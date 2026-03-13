@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Discount Duel</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+color:white;
+background:linear-gradient(120deg,#0f1226,#151b4d,#0b3b5e);
+overflow-x:hidden;
+}
+
+/* ===== BACKGROUND BLOBS ===== */
+
+.bg-blob{
+position:fixed;
+width:400px;
+height:400px;
+border-radius:50%;
+filter:blur(120px);
+opacity:.4;
+animation:floatBlob 12s infinite ease-in-out alternate;
+z-index:-1;
+}
+
+.blob1{
+background:#ff6ec7;
+top:-120px;
+left:-120px;
+}
+
+.blob2{
+background:#4facfe;
+bottom:-120px;
+right:-120px;
+animation-delay:4s;
+}
+
+.blob3{
+background:#00f2fe;
+top:40%;
+left:60%;
+animation-delay:2s;
+}
+
+@keyframes floatBlob{
+0%{transform:translateY(0px) scale(1)}
+100%{transform:translateY(-60px) scale(1.1)}
+}
+
+/* ===== PARALLAX ===== */
+
+.parallax-layer{
+transition:transform .1s ease-out;
+}
+
+/* ===== HERO ===== */
+
+.hero{
+text-align:center;
+padding:120px 20px 80px;
+}
+
+.hero h1{
+font-size:70px;
+margin-bottom:10px;
+animation:glowText 3s infinite alternate;
+}
+
+@keyframes glowText{
+0%{text-shadow:0 0 10px rgba(255,255,255,0.2)}
+100%{text-shadow:0 0 30px rgba(255,255,255,0.9)}
+}
+
+.hero p{
+opacity:.85;
+font-size:20px;
+max-width:700px;
+margin:auto;
+}
+
+/* ===== BUTTONS ===== */
+
+.buttons{
+margin-top:40px;
+}
+
+.buttons button{
+padding:16px 30px;
+border:none;
+border-radius:40px;
+font-size:18px;
+margin:10px;
+cursor:pointer;
+background:#ff7a18;
+color:white;
+transition:.3s;
+}
+
+.buttons button:hover{
+transform:translateY(-5px) scale(1.05);
+box-shadow:0 10px 30px rgba(255,120,50,.5);
+}
+
+.buttons button:active{
+transform:scale(.95);
+}
+
+/* ===== FEATURES ===== */
+
+.features{
+padding:80px 10%;
+}
+
+.features h2{
+text-align:center;
+font-size:36px;
+margin-bottom:50px;
+}
+
+.feature-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.feature{
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:20px;
+transition:.4s;
+}
+
+.feature:hover{
+transform:translateY(-12px) scale(1.03);
+background:rgba(255,255,255,0.08);
+box-shadow:0 20px 50px rgba(0,0,0,.4);
+}
+
+/* ===== TESTIMONIALS ===== */
+
+.testimonials{
+padding:80px 10%;
+text-align:center;
+}
+
+.testimonial-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.testimonial{
+background:rgba(255,255,255,0.05);
+padding:25px;
+border-radius:15px;
+transition:.3s;
+}
+
+.testimonial:hover{
+transform:scale(1.05);
+}
+
+/* ===== CTA ===== */
+
+.cta{
+padding:100px 20px;
+text-align:center;
+}
+
+.cta button{
+margin-top:30px;
+padding:18px 35px;
+border:none;
+border-radius:40px;
+font-size:18px;
+background:#ff7a18;
+color:white;
+cursor:pointer;
+transition:.3s;
+}
+
+.cta button:hover{
+transform:scale(1.05);
+box-shadow:0 10px 30px rgba(255,120,50,.4);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- animated blobs -->
+
+<div class="bg-blob blob1"></div>
+<div class="bg-blob blob2"></div>
+<div class="bg-blob blob3"></div>
+
+<!-- HERO -->
+
+<section class="hero parallax-layer">
+
+<h1>⚔️ Discount Duel</h1>
+
+<p>
+Compare prices across platforms instantly and always get the best deal.
+</p>
+
+<p style="margin-top:20px;font-style:italic">
+"Why overpay when the internet already found the cheapest deal for you?"
+</p>
+
+<div class="buttons">
+
+<button onclick="location.href='shopping.html'">
+🛒 Start Shopping
+</button>
+
+<button onclick="location.href='food.html'">
+🍔 Find Food Deals
+</button>
+
+</div>
+
+</section>
+
+<!-- FEATURES -->
+
+<section class="features parallax-layer">
+
+<h2>⚡ Why Users Love Discount Duel</h2>
+
+<div class="feature-grid">
+
+<div class="feature">
+<h3>⚡ Instant Price Comparison</h3>
+<p>Compare products across Amazon, Flipkart, Myntra instantly.</p>
+</div>
+
+<div class="feature">
+<h3>🍔 Food Deal Finder</h3>
+<p>Find the best food deals across Swiggy and Zomato.</p>
+</div>
+
+<div class="feature">
+<h3>💰 Best Value Detection</h3>
+<p>Algorithm finds the best value using price and ratings.</p>
+</div>
+
+<div class="feature">
+<h3>🚀 Faster Smart Shopping</h3>
+<p>Stop opening 5 apps. Get the best option instantly.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+
+<section class="testimonials parallax-layer">
+
+<h2>💬 What Users Say</h2>
+
+<div class="testimonial-grid">
+
+<div class="testimonial">
+"Discount Duel saved me ₹4000 on my laptop purchase."
+</div>
+
+<div class="testimonial">
+"Finally a tool that compares Swiggy and Zomato instantly."
+</div>
+
+<div class="testimonial">
+"I found the best burger deal near me in seconds."
+</div>
+
+</div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="cta parallax-layer">
+
+<h2>Start Saving Today</h2>
+
+<p>Join thousands of smart shoppers who never overpay again.</p>
+
+<button onclick="location.href='shopping.html'">
+Find Deals Now
+</button>
+
+</section>
+
+<script>
+
+/* 3D PARALLAX EFFECT */
+
+const layers=document.querySelectorAll(".parallax-layer")
+
+document.addEventListener("mousemove",(e)=>{
+
+const x=(window.innerWidth/2-e.clientX)/40
+const y=(window.innerHeight/2-e.clientY)/40
+
+layers.forEach((layer,i)=>{
+
+const depth=(i+1)*5
+
+layer.style.transform=
+`translate3d(${x*depth}px,${y*depth}px,0)`
+
+})
+
+})
+
+/* FLOATING ICONS */
+
+const icons=["🛒","💰","🍔","💻","🎧"]
+
+function createIcon(){
+
+const icon=document.createElement("div")
+
+icon.innerText=icons[Math.floor(Math.random()*icons.length)]
+
+icon.style.position="fixed"
+icon.style.left=Math.random()*100+"vw"
+icon.style.bottom="-50px"
+icon.style.fontSize="22px"
+icon.style.opacity=".3"
+icon.style.pointerEvents="none"
+icon.style.transition="transform 10s linear"
+
+document.body.appendChild(icon)
+
+setTimeout(()=>{
+icon.style.transform="translateY(-110vh)"
+},100)
+
+setTimeout(()=>{
+icon.remove()
+},10000)
+
+}
+
+setInterval(createIcon,2500)
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Discount Duel - Shopping</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* SIDE PANELS */
+
+.info-grid{
+
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+
+margin-top:60px;
+
+}
+
+.panel{
+
+background:rgba(255,255,255,0.06);
+
+padding:25px;
+
+border-radius:18px;
+
+backdrop-filter:blur(10px);
+
+}
+
+.panel h3{
+margin-bottom:15px;
+}
+
+.panel p{
+opacity:.8;
+margin-bottom:8px;
+}
+
+/* TRENDING */
+
+.trending{
+
+margin-top:50px;
+text-align:center;
+
+}
+
+.trend-btn{
+
+margin:6px;
+
+padding:10px 18px;
+
+border:none;
+
+border-radius:20px;
+
+background:#1e1e2f;
+
+color:white;
+
+cursor:pointer;
+
+transition:.2s;
+
+}
+
+.trend-btn:hover{
+
+background:#00ffc6;
+color:black;
+
+}
+
+/* STATS */
+
+.stats{
+
+display:flex;
+justify-content:center;
+
+gap:60px;
+
+margin-top:40px;
+
+}
+
+.stat{
+
+text-align:center;
+
+}
+
+.stat h2{
+
+color:#00ffc6;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="hero">
+
+<h1 class="logo">🛒 Discount Duel</h1>
+
+<p class="tagline">
+Compare prices across stores and get the best value instantly
+</p>
+
+<div class="search-wrapper">
+
+<input
+id="productInput"
+type="text"
+placeholder="Try: laptop, headphones, keyboard..."
+onkeyup="showSuggestions()"
+/>
+
+<button onclick="searchProduct()">Search</button>
+
+<div id="suggestions"></div>
+
+</div>
+
+<div id="results"></div>
+
+<div class="trending">
+
+<h3>🔥 Trending Searches</h3>
+
+<button class="trend-btn" onclick="quickSearch('laptop')">Laptop</button>
+
+<button class="trend-btn" onclick="quickSearch('mouse')">Gaming Mouse</button>
+
+<button class="trend-btn" onclick="quickSearch('keyboard')">Keyboard</button>
+
+<button class="trend-btn" onclick="quickSearch('headphone')">Headphones</button>
+
+<button class="trend-btn" onclick="quickSearch('tablet')">Tablet</button>
+
+</div>
+
+<div class="stats">
+
+<div class="stat">
+<h2>10K+</h2>
+<p>Deals Compared</p>
+</div>
+
+<div class="stat">
+<h2>₹2.3L</h2>
+<p>User Savings</p>
+</div>
+
+<div class="stat">
+<h2>5+</h2>
+<p>Platforms Compared</p>
+</div>
+
+</div>
+
+<div class="info-grid">
+
+<div class="panel">
+
+<h3>💡 Smart Shopping Tips</h3>
+
+<p>Compare price vs rating before buying.</p>
+<p>High discounts don't always mean better value.</p>
+<p>Look for the crown icon to find the best deal.</p>
+
+</div>
+
+<div class="panel">
+
+<h3>⭐ Why Use Discount Duel</h3>
+
+<p>Stop opening multiple shopping apps.</p>
+<p>Instant comparison across platforms.</p>
+<p>Find the best product value in seconds.</p>
+
+</div>
+
+</div>
+
+<button class="back-btn"
+onclick="window.location.href='index.html'">
+← Back
+</button>
+
+</div>
+
+<script src="shopping.js"></script>
+<script src="tilt.js"></script>
+
+<script>
+
+function quickSearch(item){
+
+document.getElementById("productInput").value=item
+
+searchProduct()
+
+}
+
+</script>
+
+</body>
+
+</html>

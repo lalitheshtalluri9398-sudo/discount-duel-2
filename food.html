@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Discount Duel - Food</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* PANELS */
+
+.info-grid{
+
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+
+margin-top:60px;
+
+}
+
+.panel{
+
+background:rgba(255,255,255,0.06);
+
+padding:25px;
+
+border-radius:18px;
+
+backdrop-filter:blur(10px);
+
+}
+
+/* TRENDING FOOD */
+
+.trending{
+
+margin-top:50px;
+text-align:center;
+
+}
+
+.trend-btn{
+
+margin:6px;
+
+padding:10px 18px;
+
+border:none;
+
+border-radius:20px;
+
+background:#1e1e2f;
+
+color:white;
+
+cursor:pointer;
+
+}
+
+.trend-btn:hover{
+
+background:#ff7a18;
+
+}
+
+/* STATS */
+
+.stats{
+
+display:flex;
+justify-content:center;
+
+gap:60px;
+
+margin-top:40px;
+
+}
+
+.stat{
+text-align:center;
+}
+
+.stat h2{
+color:#ff7a18;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="hero">
+
+<h1 class="logo">🍔 Discount Duel</h1>
+
+<p class="tagline">
+Find the best food deals near you instantly
+</p>
+
+<div class="search-wrapper">
+
+<input
+id="productInput"
+type="text"
+placeholder="Try: burger, biryani, pizza..."
+onkeyup="showSuggestions()"
+/>
+
+<button onclick="searchProduct()">Search</button>
+
+<div id="suggestions"></div>
+
+</div>
+
+<div id="results"></div>
+
+<div class="trending">
+
+<h3>🔥 Popular Food Searches</h3>
+
+<button class="trend-btn" onclick="quickSearch('burger')">Burger</button>
+
+<button class="trend-btn" onclick="quickSearch('biryani')">Biryani</button>
+
+<button class="trend-btn" onclick="quickSearch('pizza')">Pizza</button>
+
+<button class="trend-btn" onclick="quickSearch('pasta')">Pasta</button>
+
+<button class="trend-btn" onclick="quickSearch('noodles')">Noodles</button>
+
+</div>
+
+<div class="stats">
+
+<div class="stat">
+<h2>8K+</h2>
+<p>Meals Compared</p>
+</div>
+
+<div class="stat">
+<h2>₹95K</h2>
+<p>User Savings</p>
+</div>
+
+<div class="stat">
+<h2>4+</h2>
+<p>Food Platforms</p>
+</div>
+
+</div>
+
+<div class="info-grid">
+
+<div class="panel">
+
+<h3>🍽 Food Deal Tips</h3>
+
+<p>Look for high ratings and discounts.</p>
+<p>Sometimes combo meals give better value.</p>
+<p>Check the crown icon for the best deal.</p>
+
+</div>
+
+<div class="panel">
+
+<h3>🚀 Why Use Discount Duel</h3>
+
+<p>Compare Swiggy and Zomato instantly.</p>
+<p>Find the cheapest food options nearby.</p>
+<p>Save money on every meal.</p>
+
+</div>
+
+</div>
+
+<button class="back-btn"
+onclick="window.location.href='index.html'">
+← Back
+</button>
+
+</div>
+
+<script src="food.js"></script>
+<script src="tilt.js"></script>
+
+<script>
+
+function quickSearch(item){
+
+document.getElementById("productInput").value=item
+
+searchProduct()
+
+}
+
+</script>
+
+</body>
+
+</html>

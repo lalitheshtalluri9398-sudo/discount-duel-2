@@ -1,0 +1,367 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI;
+}
+
+body{
+
+min-height:100vh;
+color:white;
+
+/* animated gradient background */
+
+background:linear-gradient(
+-45deg,
+#0b0f2a,
+#11164a,
+#1b0f36,
+#0b0f2a
+);
+
+background-size:400% 400%;
+
+animation:bgMove 18s infinite linear;
+
+display:flex;
+justify-content:center;
+
+}
+
+@keyframes bgMove{
+
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+
+}
+
+/* HERO */
+
+.hero{
+width:100%;
+max-width:1200px;
+padding:90px 20px;
+text-align:center;
+}
+
+/* TITLE GLOW */
+
+.logo{
+
+font-size:60px;
+
+animation:titleGlow 3s infinite alternate;
+
+}
+
+@keyframes titleGlow{
+
+0%{
+text-shadow:0 0 5px #00ffc6;
+}
+
+100%{
+text-shadow:0 0 25px #00ffc6;
+}
+
+}
+
+.tagline{
+opacity:.7;
+margin-bottom:40px;
+}
+
+/* SEARCH BAR */
+
+.search-wrapper{
+
+display:flex;
+justify-content:center;
+gap:10px;
+
+margin-bottom:40px;
+
+position:relative;
+
+}
+
+.search-wrapper input{
+
+width:360px;
+padding:16px;
+
+border-radius:30px;
+border:none;
+
+font-size:16px;
+
+transition:.3s;
+
+}
+
+.search-wrapper input:focus{
+
+outline:none;
+
+box-shadow:0 0 15px #00ffc6;
+
+transform:scale(1.05);
+
+}
+
+.search-wrapper button{
+
+padding:16px 28px;
+
+border-radius:30px;
+border:none;
+
+background:#ff7a18;
+color:white;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.search-wrapper button:hover{
+
+transform:scale(1.1);
+
+box-shadow:0 0 15px orange;
+
+}
+
+/* SUGGESTIONS */
+
+#suggestions{
+
+position:absolute;
+top:60px;
+width:360px;
+
+background:white;
+color:black;
+
+border-radius:10px;
+
+overflow:hidden;
+
+z-index:1000;
+
+}
+
+.suggestion{
+
+padding:12px;
+cursor:pointer;
+
+}
+
+.suggestion:hover{
+
+background:#eee;
+
+}
+
+/* GRID */
+
+#results{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+gap:30px;
+
+}
+
+/* CARDS */
+
+.card{
+
+background:rgba(255,255,255,0.08);
+
+backdrop-filter:blur(12px);
+
+border-radius:20px;
+
+padding:25px;
+
+box-shadow:0 15px 40px rgba(0,0,0,.6);
+
+animation:cardEnter .6s ease;
+
+transition:transform .3s;
+
+}
+
+/* CARD ENTER */
+
+@keyframes cardEnter{
+
+0%{
+opacity:0;
+transform:translateY(40px) scale(.9);
+}
+
+100%{
+opacity:1;
+transform:translateY(0) scale(1);
+}
+
+}
+
+/* IMAGE */
+
+.product-img{
+
+width:100%;
+height:150px;
+
+object-fit:cover;
+
+border-radius:12px;
+
+margin-bottom:15px;
+
+}
+
+/* BEST DEAL PULSE */
+
+.best{
+
+border:2px solid #00ffc6;
+
+animation:pulseDeal 2s infinite;
+
+}
+
+@keyframes pulseDeal{
+
+0%{
+box-shadow:0 0 10px #00ffc6;
+}
+
+50%{
+box-shadow:0 0 30px #00ffc6;
+}
+
+100%{
+box-shadow:0 0 10px #00ffc6;
+}
+
+}
+
+/* PRICE */
+
+.price{
+
+font-size:20px;
+color:#ffd54f;
+
+}
+
+.discount{
+
+color:#00ffc6;
+font-weight:bold;
+
+}
+
+/* PRICE BAR */
+
+.price-bar{
+
+height:6px;
+
+background:#333;
+
+border-radius:6px;
+
+margin-top:10px;
+
+overflow:hidden;
+
+}
+
+.price-fill{
+
+height:6px;
+
+background:linear-gradient(
+90deg,
+#00ffc6,
+#00aaff
+);
+
+animation:barMove 3s infinite alternate;
+
+}
+
+@keyframes barMove{
+
+0%{width:20%}
+100%{width:90%}
+
+}
+
+/* BACK BUTTON */
+
+.back-btn{
+
+margin-top:40px;
+
+padding:14px 30px;
+
+border-radius:30px;
+
+border:none;
+
+background:#222;
+
+color:white;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.back-btn:hover{
+
+transform:scale(1.1);
+
+box-shadow:0 0 15px #00ffc6;
+
+}
+
+/* FLOATING ICONS */
+
+.floating{
+
+position:absolute;
+
+font-size:50px;
+
+animation:float 6s infinite ease-in-out;
+
+}
+
+.icon1{top:20%;left:15%}
+.icon2{top:70%;left:25%}
+.icon3{top:30%;right:20%}
+.icon4{bottom:20%;right:15%}
+
+@keyframes float{
+
+0%{transform:translateY(0)}
+50%{transform:translateY(-25px)}
+100%{transform:translateY(0)}
+
+}
